@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T04:22:27.714Z",
+  "generatedAt": "2026-12-13T21:30:08.598Z",
   "apps": [
     {
       "id": "albert.presenter",
@@ -20,7 +20,7 @@
         "repo": "https://github.com/Albertii04/open-app-store"
       },
       "resolvedFrom": "manual",
-      "resolvedAt": "2026-12-13T04:22:25.378Z"
+      "resolvedAt": "2026-12-13T21:30:06.290Z"
     },
     {
       "id": "org.gimp",
@@ -43,7 +43,7 @@
         "repo": "https://gitlab.gnome.org/GNOME/gimp"
       },
       "resolvedFrom": "manual",
-      "resolvedAt": "2026-12-13T04:22:25.381Z"
+      "resolvedAt": "2026-12-13T21:30:06.294Z"
     },
     {
       "id": "org.localsend",
@@ -74,11 +74,11 @@
       },
       "metrics": {
         "repo": "https://github.com/localsend/localsend",
-        "stars": 103567,
+        "stars": 103718,
         "lastCommit": "2026-12-12T22:11:12Z"
       },
       "resolvedFrom": "localsend/localsend",
-      "resolvedAt": "2026-12-13T04:22:25.381Z",
+      "resolvedAt": "2026-12-13T21:30:06.294Z",
       "notes": "Contains crucial bug fixes and QoL changes for Android TV.\r\n\r\n- feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)\r\n- feat(android): draw a focus ring around the focused control on TV (@Tienisto)\r\n- security: verify the saved fingerprint when sending to a favorite device (@Tienisto)\r\n- security: limit the size of JSON request bodies to prevent memory exhaustion (@Tienisto)\r\n- perf: stop the rotating logo animation when idle, covered or in background (@juanjomurillo12)\r\n- fix: show loading indicator while importing a large file selection from \"Send to\" or launch arguments (@zhangkom)\r\n- fix: keep multicast discovery working on old kernels without `SO_REUSEPORT` (@k6G52m4Dz75W)\r\n- fix: remove dead Ko-fi donate button (@Bittu-the-coder)\r\n- fix(cli): remove the file of an upload that did not complete (@imeerkhurram)\r\n- fix(android): navigation fixes for TV (@Tienisto)\r\n- fix(linux): drag and drop from Dolphin and other portal-based file managers adds no files (@mehmetbahadirgungor)\r\n\r\n[Full Changelog](https://github.com/localsend/localsend/blob/main/app/assets/CHANGELOG.md)",
       "images": [
         "https://localsend.org/img/sponsors/tesmu.svg",
@@ -117,11 +117,11 @@
       },
       "metrics": {
         "repo": "https://github.com/jgraph/drawio-desktop",
-        "stars": 64403,
+        "stars": 64414,
         "lastCommit": "2026-12-03T08:36:01Z"
       },
       "resolvedFrom": "jgraph/drawio-desktop",
-      "resolvedAt": "2026-12-13T04:22:26.273Z",
+      "resolvedAt": "2026-12-13T21:30:07.106Z",
       "notes": "## Release Notes for 32.8.0\r\n\r\n[Windows Installer](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0-windows-installer.exe)\r\n[Windows No Installer (zip)](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0-windows.zip)\r\n[macOS - Universal](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-universal-32.8.0.dmg)\r\nLinux - [deb](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-amd64-32.8.0.deb), [AppImage](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-x86_64-32.8.0.AppImage) or [rpm](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-x86_64-32.8.0.rpm)\r\n\r\n**ChangeLog:**\r\n\r\n- Uses electron 44.12.0\r\n- Ships the new Fusion interface: new installs start with it, existing installs keep their interface and are offered to try it without a restart, and the way back to the Classic interface is in the ... menu\r\n- Shows the menus of the editor in the macOS menu bar as well [jgraph/drawio-desktop#2551]\r\n- Adds -f json to the command line export, with the same output as File > Export as > JSON; an unknown export format now fails instead of writing a PDF [jgraph/drawio-desktop#2591]\r\n- Adds --optimize-svg to the command line export for smaller SVG files\r\n- Adds --all-layers-bounds to the command line export, so images of single layers have the same size and line up [hediet/vscode-drawio#559]\r\n- Opens a diagram file dropped onto the window without an error [jgraph/drawio#5863]\r\n- Exports diagrams whose file name contains a percent sign, which failed with an error before\r\n- Each export now gets its own diagram when several exports run at the same time, so a PDF file can no longer get the diagram of another window\r\n- Says why files inside the app's own program folder cannot be opened or saved, instead of only \"path not authorised\" [jgraph/drawio#5631]\r\n- Files on mapped and subst drives that version 31.5.2 or older remembered open again from Open Recent without being reopened through the file dialog\r\n- The macOS Quick Look preview can no longer load remote content or run script from a previewed diagram, and draws stencil shapes and formulas without the network\r\n- Updates to [draw.io core 32.8.0](https://github.com/jgraph/drawio/blob/v32.8.0/ChangeLog). All changes from 32.7.4 to 32.8.0 are added in this build.\r\n\r\n**Testing:**\r\n\r\nVerified against the packaged, signed macOS build. Windows and Linux packages were verified from the produced release artifacts, their sizes and update manifests, rather than by running them.\r\n\r\nBase checks\r\n\r\n- Launch, open a file passed on the command line, add and edit shapes, change styles, undo and redo, copy and paste, save without a dialog, reopen, insert and remove pages, and zoom\r\n- Export to PNG, JPEG, SVG, PDF, XML and HTML from the command line, covering scale, border, transparency, cropping, page selection with -p and --size page, and to PNG and PDF from the app\r\n- Diagram round trip in an exported PNG and PDF, including reopening the exported PDF and recovering both pages and their contents\r\n- Mermaid and CSV import, and the --layout and --normalize options from the command line\r\n- Shape search, stencils and shape bundles, and the export dialogs\r\n- Settings survive a restart, drafts of unsaved changes are offered when the file is opened again, and a local library saves three times in a row\r\n- The macOS bundle is signed with a Developer ID certificate under the hardened runtime, is notarised and stapled, and the Quick Look app extension is sandboxed, separately signed and registered\r\n- The Electron security fuses are applied\r\n- The update manifests of all five platforms name this version and files that exist\r\n- 434 unit tests pass\r\n\r\nThe Fusion interface\r\n\r\n- A new install starts in Fusion with the hint to use the Classic interface instead, and Help > About shows the version\r\n- An install that started before keeps the Classic interface after the upgrade and is offered Fusion; Try it switches without a restart\r\n\r\nCommand line exports\r\n\r\n- -f json with all pages and an embedded diagram gives both pages, -p 2 gives only the second page, and CSV input exports as JSON; -f gif fails with exit code 1 and writes no file [jgraph/drawio-desktop#2591]\r\n- --optimize-svg makes a 20.7 KB SVG 3.9 KB with its labels, keeps the embedded diagram with -e, and other formats ignore it with one warning\r\n- --layers 1 with --all-layers-bounds gives an image the size of all layers (444 by 304 instead of 84 by 44) [hediet/vscode-drawio#559]\r\n- PNG exports of thin strokes at four zoom levels are identical to the previous release\r\n\r\nExports and files in the app\r\n\r\n- Three PDF exports started at the same time each contain their own diagram\r\n- PDF exports of files named \"100% plan\" and \"50%20off\" complete and keep those names as their titles\r\n- A PNG export carries the requested 300 DPI\r\n- .drawio.png and .drawio.pdf files save without a dialog, stay PNG and PDF, and keep a hidden layer hidden\r\n- A diagram file dropped onto the window opens with both pages [jgraph/drawio#5863]\r\n- Templates open in the new template dialog with their previews\r\n\r\nChecks around the changes\r\n\r\n- A file inside the app's program folder is refused with the new message, and a remembered path stored in other letter case is readable after the upgrade\r\n- Reads, writes and file checks of paths the user has not authorised are refused, also through a symbolic link in an authorised folder and into the settings folder, and file and javascript links are not opened externally\r\n- The editor hands its menus to the macOS menu bar, holds them while a dialog is open, and runs Select All and Duplicate when the menu bar asks for them\r\n- The Quick Look preview allows only scripts from its own files and carries the stencil and formula scripts it needs\r\n- Starting with DRAWIO_ENV=dev loads the packaged editor without errors\r\n",
       "images": [],
       "publishedAt": "2026-12-03T10:50:03Z"
@@ -152,11 +152,11 @@
       },
       "metrics": {
         "repo": "https://github.com/logseq/logseq",
-        "stars": 45872,
-        "lastCommit": "2026-12-13T03:07:36Z"
+        "stars": 45873,
+        "lastCommit": "2026-12-13T16:19:41Z"
       },
       "resolvedFrom": "logseq/logseq",
-      "resolvedAt": "2026-12-13T04:22:27.085Z",
+      "resolvedAt": "2026-12-13T21:30:07.887Z",
       "notes": "Logseq 2.0.4 Beta speeds up large DB graph downloads and lets self-hosted graph owners create access tokens for the Logseq REST API.\r\n\r\n## Features\r\n\r\n- **Create access tokens for self-hosted graphs.** Graph owners can create, list, and revoke graph-scoped personal access tokens in Settings.\r\n\r\n## Enhancements\r\n\r\n- **Open downloaded graphs sooner.** Logseq opens the graph while up to four attachments download at a time in the background. It rebuilds the search index after switching. Temporary download graphs stay out of the graph switcher. If you switch away, Logseq fetches any remaining attachments when you reopen the graph.\r\n- **Reuse the password for encrypted graphs.** Electron saves the password in its Keychain entry and reuses it for other downloads on the same account. Press Enter or click Submit to unlock a graph.\r\n- **Fill gaps in Japanese translations.** More editor, graph, and publishing controls are now available in Japanese.\r\n\r\n## Fixes\r\n\r\n- **Preserve block structure during sync.** Keep child blocks moved by a merge and retain the graph snapshots needed for incremental checksum validation.\r\n- **Apply the preferred date format to all journal headings.** Changing the date format updates existing journal headings and preserves journal links.\r\n- **Open pages that contain Markdown links to `#`.** Bare-anchor links now keep their labels and no longer crash the page.\r\n- **Fix responsive images on published pages.** Pages use successfully uploaded image variants and report their actual widths so browsers can choose an appropriate size.\r\n- **Improve password-protected publishing.** Keep the unlock dialog open when a password submission is rejected.\r\n- **Sync upgraded journals.** Recover missing creation timestamps from existing modification timestamps and keep journal migrations in sync across devices.\r\n- **Stop repeating rejected block-order repairs.** Logseq rolls back the rejected repair and keeps later edits.\r\n- **Preserve references in encrypted graphs.** Deleting content through the API checks what will actually be removed, including comment replies.\r\n- **Fix CLI output and shell completion.** Block and property creation return the correct IDs, and zsh completion escapes text correctly. Inserting a sibling after an untitled block preserves the original block.\r\n\r\n## Thanks\r\n\r\nThanks to [@prithvihv](https://github.com/prithvihv), [@VictorVow](https://github.com/VictorVow), and [@yuk1-kondo](https://github.com/yuk1-kondo) for their fixes and translations. Thanks to everyone who reported issues and tested this beta.\r\n\r\n[Full changelog](https://github.com/logseq/logseq/compare/2.0.3...2.0.4)\r\n",
       "images": [
         "https://user-images.githubusercontent.com/25513724/221387376-4dc419c2-0d0a-460c-a920-2d211e78b456.gif",
