@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T21:57:24.940Z",
+  "generatedAt": "2026-12-19T05:08:04.730Z",
   "apps": [
     {
       "id": "albert.presenter",
@@ -20,7 +20,7 @@
         "repo": "https://github.com/Albertii04/open-app-store"
       },
       "resolvedFrom": "manual",
-      "resolvedAt": "2026-12-18T21:57:22.346Z"
+      "resolvedAt": "2026-12-19T05:08:02.471Z"
     },
     {
       "id": "org.gimp",
@@ -43,7 +43,7 @@
         "repo": "https://gitlab.gnome.org/GNOME/gimp"
       },
       "resolvedFrom": "manual",
-      "resolvedAt": "2026-12-18T21:57:22.349Z"
+      "resolvedAt": "2026-12-19T05:08:02.475Z"
     },
     {
       "id": "org.localsend",
@@ -74,11 +74,11 @@
       },
       "metrics": {
         "repo": "https://github.com/localsend/localsend",
-        "stars": 104720,
+        "stars": 104763,
         "lastCommit": "2026-12-14T16:11:33Z"
       },
       "resolvedFrom": "localsend/localsend",
-      "resolvedAt": "2026-12-18T21:57:22.349Z",
+      "resolvedAt": "2026-12-19T05:08:02.475Z",
       "notes": "Contains crucial bug fixes and QoL changes for Android TV.\r\n\r\n- feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)\r\n- feat(android): draw a focus ring around the focused control on TV (@Tienisto)\r\n- security: verify the saved fingerprint when sending to a favorite device (@Tienisto)\r\n- security: limit the size of JSON request bodies to prevent memory exhaustion (@Tienisto)\r\n- perf: stop the rotating logo animation when idle, covered or in background (@juanjomurillo12)\r\n- fix: show loading indicator while importing a large file selection from \"Send to\" or launch arguments (@zhangkom)\r\n- fix: keep multicast discovery working on old kernels without `SO_REUSEPORT` (@k6G52m4Dz75W)\r\n- fix: remove dead Ko-fi donate button (@Bittu-the-coder)\r\n- fix(cli): remove the file of an upload that did not complete (@imeerkhurram)\r\n- fix(android): navigation fixes for TV (@Tienisto)\r\n- fix(linux): drag and drop from Dolphin and other portal-based file managers adds no files (@mehmetbahadirgungor)\r\n\r\n[Full Changelog](https://github.com/localsend/localsend/blob/main/app/assets/CHANGELOG.md)",
       "images": [
         "https://localsend.org/img/sponsors/tesmu.svg",
@@ -117,11 +117,11 @@
       },
       "metrics": {
         "repo": "https://github.com/jgraph/drawio-desktop",
-        "stars": 64511,
+        "stars": 64515,
         "lastCommit": "2026-12-15T08:24:32Z"
       },
       "resolvedFrom": "jgraph/drawio-desktop",
-      "resolvedAt": "2026-12-18T21:57:23.300Z",
+      "resolvedAt": "2026-12-19T05:08:03.359Z",
       "notes": "## Release Notes for 32.8.8\r\n\r\n[Windows Installer](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-32.8.8-windows-installer.exe)\r\n[Windows No Installer (zip)](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-32.8.8-windows.zip)\r\n[macOS - Universal](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-universal-32.8.8.dmg)\r\nLinux - [deb](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-amd64-32.8.8.deb), [AppImage](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-x86_64-32.8.8.AppImage) or [rpm](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-x86_64-32.8.8.rpm)\r\n\r\n**ChangeLog:**\r\n\r\n- Uses electron 45.7.0\r\n- Adds a company configuration: administrators can give every user of a machine the same libraries, templates, fonts, colours and desktop settings, as defaults or enforced, through a file, environment variables, macOS managed preferences or Windows policy. Enforced settings are locked in the menus. See the [administrator guide](https://github.com/jgraph/drawio-desktop/blob/v32.8.8/doc/COMPANY_CONFIGURATION.md) [jgraph/drawio-desktop#2461] [jgraph/drawio-desktop#2607]\r\n- Opens a file named with a relative path on the command line from the folder it was started in, also when draw.io is already running [jgraph/drawio-desktop#2623]\r\n- Shows the file's own error for a missing file named on the command line instead of \"path not authorised\", and lets draw.io read it for that session once it exists [jgraph/drawio#5867]\r\n- Refuses files anywhere inside the draw.io application on macOS, not only in its app.asar archive\r\n- Keeps files and libraries that are opened at every start among the remembered files, so they are no longer refused after 500 other files were opened\r\n- The command line --layout option runs ELK layouts without a time limit, and flows and trees from left to right start their connectors on the right [jgraph/drawio-desktop#2620]\r\n- Updates to [draw.io core 32.8.8](https://github.com/jgraph/drawio/blob/v32.8.8/ChangeLog). All changes from 32.8.0 to 32.8.8 are added in this build.\r\n\r\n**Testing:**\r\n\r\nVerified against the packaged, signed macOS build, with each fix of this release also tried on 32.8.0 to show the difference. Windows and Linux packages were verified from the produced release artifacts, their sizes and update manifests, rather than by running them.\r\n\r\nBase checks\r\n\r\n- Launch in the Fusion and Classic interfaces with no failed loads, open a file passed on the command line, add and edit shapes, change styles, undo and redo, copy and paste through the system clipboard, save, rename pages and zoom\r\n- Export to PNG, JPEG, SVG, PDF, XML and HTML from the command line, covering scale, border, transparency, cropping, page selection and --size page, and to PNG and PDF from the app\r\n- Diagram round trip in an exported PDF, reopening it and recovering both pages and their contents\r\n- Mermaid and CSV import, --layout and --normalize from the command line\r\n- Shape search, the export dialogs and the print dialog\r\n- The macOS bundle is signed with a Developer ID certificate under the hardened runtime, is notarised and stapled, and the Quick Look extension is sandboxed, separately signed and registered for this build\r\n- The Electron security fuses are applied\r\n- The update manifests of all five platforms name 32.8.8\r\n- 597 unit tests pass\r\n\r\nCompany configuration\r\n\r\n- Defaults and enforced values from the DRAWIO_CONFIG variable reach the editor; enforced spell check and Google Fonts are locked in the menus as managed by your organisation, and an enforced editor setting is hidden in Extras > Configuration [jgraph/drawio-desktop#2461]\r\n- A shape library named in a DRAWIO_CONFIG_FILE configuration opens at start without a prompt and cannot be written [jgraph/drawio-desktop#2607]\r\n- Removing the configuration removes its values at the next start and keeps the user's own\r\n- Without a company configuration nothing changes for the user\r\n\r\nFiles named on the command line\r\n\r\n- A relative path opens from the folder draw.io was started in, at start and in an instance that is already running [jgraph/drawio-desktop#2623]\r\n- A missing file shows its own error, can be read once it exists, and is not remembered after a restart [jgraph/drawio#5867]\r\n- Files inside the draw.io application are refused with the program folder message\r\n\r\nChecks around the changes\r\n\r\n- A profile from 32.8.0 keeps its recent files, settings and shape library after the upgrade\r\n- .drawio.svg files open and save\r\n- Rotation angles stay between 0 and 360 [jgraph/drawio-desktop#2619]\r\n- PNG export with the grid on draws the grid [jgraph/drawio-desktop#2617]\r\n- The print dialog offers Skip Empty Pages\r\n- Diagrams with flow animation export to PNG and PDF from the command line\r\n",
       "images": [],
       "publishedAt": "2026-12-15T08:25:32Z"
@@ -152,11 +152,11 @@
       },
       "metrics": {
         "repo": "https://github.com/logseq/logseq",
-        "stars": 45937,
-        "lastCommit": "2026-12-18T21:54:31Z"
+        "stars": 45940,
+        "lastCommit": "2026-12-19T04:56:06Z"
       },
       "resolvedFrom": "logseq/logseq",
-      "resolvedAt": "2026-12-18T21:57:24.096Z",
+      "resolvedAt": "2026-12-19T05:08:04.031Z",
       "notes": "Logseq 2.0.4 Beta speeds up large DB graph downloads and lets self-hosted graph owners create access tokens for the Logseq REST API.\r\n\r\n## Features\r\n\r\n- **Create access tokens for self-hosted graphs.** Graph owners can create, list, and revoke graph-scoped personal access tokens in Settings.\r\n\r\n## Enhancements\r\n\r\n- **Open downloaded graphs sooner.** Logseq opens the graph while up to four attachments download at a time in the background. It rebuilds the search index after switching. Temporary download graphs stay out of the graph switcher. If you switch away, Logseq fetches any remaining attachments when you reopen the graph.\r\n- **Reuse the password for encrypted graphs.** Electron saves the password in its Keychain entry and reuses it for other downloads on the same account. Press Enter or click Submit to unlock a graph.\r\n- **Fill gaps in Japanese translations.** More editor, graph, and publishing controls are now available in Japanese.\r\n\r\n## Fixes\r\n\r\n- **Preserve block structure during sync.** Keep child blocks moved by a merge and retain the graph snapshots needed for incremental checksum validation.\r\n- **Apply the preferred date format to all journal headings.** Changing the date format updates existing journal headings and preserves journal links.\r\n- **Open pages that contain Markdown links to `#`.** Bare-anchor links now keep their labels and no longer crash the page.\r\n- **Fix responsive images on published pages.** Pages use successfully uploaded image variants and report their actual widths so browsers can choose an appropriate size.\r\n- **Improve password-protected publishing.** Keep the unlock dialog open when a password submission is rejected.\r\n- **Sync upgraded journals.** Recover missing creation timestamps from existing modification timestamps and keep journal migrations in sync across devices.\r\n- **Stop repeating rejected block-order repairs.** Logseq rolls back the rejected repair and keeps later edits.\r\n- **Preserve references in encrypted graphs.** Deleting content through the API checks what will actually be removed, including comment replies.\r\n- **Fix CLI output and shell completion.** Block and property creation return the correct IDs, and zsh completion escapes text correctly. Inserting a sibling after an untitled block preserves the original block.\r\n\r\n## Thanks\r\n\r\nThanks to [@prithvihv](https://github.com/prithvihv), [@VictorVow](https://github.com/VictorVow), and [@yuk1-kondo](https://github.com/yuk1-kondo) for their fixes and translations. Thanks to everyone who reported issues and tested this beta.\r\n\r\n[Full changelog](https://github.com/logseq/logseq/compare/2.0.3...2.0.4)\r\n",
       "images": [
         "https://user-images.githubusercontent.com/25513724/221387376-4dc419c2-0d0a-460c-a920-2d211e78b456.gif",
