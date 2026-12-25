@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T22:51:05.488Z",
+  "generatedAt": "2026-12-25T05:57:13.910Z",
   "apps": [
     {
       "id": "albert.presenter",
@@ -20,7 +20,7 @@
         "repo": "https://github.com/Albertii04/open-app-store"
       },
       "resolvedFrom": "manual",
-      "resolvedAt": "2026-12-24T22:51:03.055Z"
+      "resolvedAt": "2026-12-25T05:57:11.254Z"
     },
     {
       "id": "org.gimp",
@@ -43,7 +43,7 @@
         "repo": "https://gitlab.gnome.org/GNOME/gimp"
       },
       "resolvedFrom": "manual",
-      "resolvedAt": "2026-12-24T22:51:03.059Z"
+      "resolvedAt": "2026-12-25T05:57:11.257Z"
     },
     {
       "id": "org.localsend",
@@ -74,11 +74,11 @@
       },
       "metrics": {
         "repo": "https://github.com/localsend/localsend",
-        "stars": 106079,
+        "stars": 106134,
         "lastCommit": "2026-12-14T16:11:33Z"
       },
       "resolvedFrom": "localsend/localsend",
-      "resolvedAt": "2026-12-24T22:51:03.059Z",
+      "resolvedAt": "2026-12-25T05:57:11.257Z",
       "notes": "Contains crucial bug fixes and QoL changes for Android TV.\r\n\r\n- feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)\r\n- feat(android): draw a focus ring around the focused control on TV (@Tienisto)\r\n- security: verify the saved fingerprint when sending to a favorite device (@Tienisto)\r\n- security: limit the size of JSON request bodies to prevent memory exhaustion (@Tienisto)\r\n- perf: stop the rotating logo animation when idle, covered or in background (@juanjomurillo12)\r\n- fix: show loading indicator while importing a large file selection from \"Send to\" or launch arguments (@zhangkom)\r\n- fix: keep multicast discovery working on old kernels without `SO_REUSEPORT` (@k6G52m4Dz75W)\r\n- fix: remove dead Ko-fi donate button (@Bittu-the-coder)\r\n- fix(cli): remove the file of an upload that did not complete (@imeerkhurram)\r\n- fix(android): navigation fixes for TV (@Tienisto)\r\n- fix(linux): drag and drop from Dolphin and other portal-based file managers adds no files (@mehmetbahadirgungor)\r\n\r\n[Full Changelog](https://github.com/localsend/localsend/blob/main/app/assets/CHANGELOG.md)",
       "images": [
         "https://localsend.org/img/sponsors/tesmu.svg",
@@ -117,11 +117,11 @@
       },
       "metrics": {
         "repo": "https://github.com/jgraph/drawio-desktop",
-        "stars": 64602,
+        "stars": 64605,
         "lastCommit": "2026-12-23T23:55:58Z"
       },
       "resolvedFrom": "jgraph/drawio-desktop",
-      "resolvedAt": "2026-12-24T22:51:04.014Z",
+      "resolvedAt": "2026-12-25T05:57:12.244Z",
       "notes": "## Release Notes for 33.0.9\r\n\r\n[Windows Installer](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9-windows-installer.exe)\r\n[Windows No Installer (zip)](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9-windows.zip)\r\n[macOS - Universal](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-universal-33.0.9.dmg)\r\nLinux - [deb](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-amd64-33.0.9.deb), [AppImage](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-x86_64-33.0.9.AppImage) or [rpm](https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-x86_64-33.0.9.rpm)\r\n\r\n**ChangeLog:**\r\n\r\n- PDFs exported on the command line have the output file name as their title instead of export3.html [jgraph/drawio-desktop#2642]\r\n- Moves the window zoom on macOS from the Help menu to Interface Size in the View menu of the menu bar\r\n- Shows the desktop app's own items in the macOS menu bar in the language of the editor\r\n- Opens the question for the update check interval on macOS in the window in use\r\n- Removes Save Image from the right-click menu of images, which saved into the Downloads folder without asking. Save Image As... remains\r\n- Drops unused files and third-party packages from the app, which makes the downloads 0.5 to 1 MB smaller\r\n- Updates to [draw.io core 33.0.9](https://github.com/jgraph/drawio/blob/v33.0.9/ChangeLog). All changes from 33.0.6 to 33.0.9 are added in this build.\r\n\r\n**Testing:**\r\n\r\nVerified against the packaged, signed macOS build. Windows and Linux packages were verified from the produced release artifacts, their sizes and update manifests, and the build logs, rather than by running them.\r\n\r\nBase checks\r\n\r\n- Launch, open a file passed on the command line, add shapes, change styles, undo and redo, copy and paste through the system clipboard, save, reopen, insert and delete pages, rename a page, and zoom\r\n- Export to PNG and PDF from the app, and to PNG, JPEG, SVG, PDF, XML and HTML from the command line, covering scale, border, transparency, cropping, page selection and --size page\r\n- Diagram round trip in exported PNG, SVG and PDF files, including reopening an exported PDF and recovering both pages\r\n- Mermaid and CSV import, --layout and --normalize from the command line\r\n- Shape search, stencils and shape libraries rendering from the bundled files without network requests\r\n- The export and print dialogs open, and the Fusion and Classic themes start without errors\r\n- Quick Look preview on macOS is registered for this build, sandboxed and signed\r\n- The macOS bundle is signed with a Developer ID certificate under the hardened runtime, is notarised and stapled, and the download matches the published file byte for byte\r\n- The Electron security fuses are applied\r\n- 751 unit tests pass\r\n\r\nTitles of exported PDFs\r\n\r\n- The title follows the output file name with and without -o, for output into a folder, for names numbered by --check, and for names with spaces, umlauts and a percent sign [jgraph/drawio-desktop#2642]\r\n\r\nSettings and packages\r\n\r\n- An upgrade from 33.0.6 keeps the units, the window position and the remembered files, also after a restart\r\n- The app contains only the files it needs, and starts without a request to a missing file\r\n- PNG files with an embedded diagram are identical to those of 33.0.6\r\n\r\nChecks around the changes\r\n\r\n- Reads, writes and stats of paths the user has not authorised are refused, also through a symbolic link in the folder of an open diagram\r\n- Backups hold the previous state of the file, and a backup name planted as a symbolic link does not change the file it points to\r\n- Drafts are written and found again, and a shape library keeps every entry over repeated saves\r\n- A change to the open file from outside is noticed while the window is in the background\r\n- The window zoom works from a second window, also after the first one is closed\r\n- About and the Help menu show 33.0.9\r\n- All five update manifests name 33.0.9, with the x64 and arm64 Windows installers in their own manifests\r\n",
       "images": [],
       "publishedAt": "2026-12-24T08:37:45Z"
@@ -152,11 +152,11 @@
       },
       "metrics": {
         "repo": "https://github.com/logseq/logseq",
-        "stars": 46054,
-        "lastCommit": "2026-12-24T22:46:41Z"
+        "stars": 46058,
+        "lastCommit": "2026-12-25T05:38:58Z"
       },
       "resolvedFrom": "logseq/logseq",
-      "resolvedAt": "2026-12-24T22:51:04.759Z",
+      "resolvedAt": "2026-12-25T05:57:13.046Z",
       "notes": "Logseq 2.0.4 Beta speeds up large DB graph downloads and lets self-hosted graph owners create access tokens for the Logseq REST API.\r\n\r\n## Features\r\n\r\n- **Create access tokens for self-hosted graphs.** Graph owners can create, list, and revoke graph-scoped personal access tokens in Settings.\r\n\r\n## Enhancements\r\n\r\n- **Open downloaded graphs sooner.** Logseq opens the graph while up to four attachments download at a time in the background. It rebuilds the search index after switching. Temporary download graphs stay out of the graph switcher. If you switch away, Logseq fetches any remaining attachments when you reopen the graph.\r\n- **Reuse the password for encrypted graphs.** Electron saves the password in its Keychain entry and reuses it for other downloads on the same account. Press Enter or click Submit to unlock a graph.\r\n- **Fill gaps in Japanese translations.** More editor, graph, and publishing controls are now available in Japanese.\r\n\r\n## Fixes\r\n\r\n- **Preserve block structure during sync.** Keep child blocks moved by a merge and retain the graph snapshots needed for incremental checksum validation.\r\n- **Apply the preferred date format to all journal headings.** Changing the date format updates existing journal headings and preserves journal links.\r\n- **Open pages that contain Markdown links to `#`.** Bare-anchor links now keep their labels and no longer crash the page.\r\n- **Fix responsive images on published pages.** Pages use successfully uploaded image variants and report their actual widths so browsers can choose an appropriate size.\r\n- **Improve password-protected publishing.** Keep the unlock dialog open when a password submission is rejected.\r\n- **Sync upgraded journals.** Recover missing creation timestamps from existing modification timestamps and keep journal migrations in sync across devices.\r\n- **Stop repeating rejected block-order repairs.** Logseq rolls back the rejected repair and keeps later edits.\r\n- **Preserve references in encrypted graphs.** Deleting content through the API checks what will actually be removed, including comment replies.\r\n- **Fix CLI output and shell completion.** Block and property creation return the correct IDs, and zsh completion escapes text correctly. Inserting a sibling after an untitled block preserves the original block.\r\n\r\n## Thanks\r\n\r\nThanks to [@prithvihv](https://github.com/prithvihv), [@VictorVow](https://github.com/VictorVow), and [@yuk1-kondo](https://github.com/yuk1-kondo) for their fixes and translations. Thanks to everyone who reported issues and tested this beta.\r\n\r\n[Full changelog](https://github.com/logseq/logseq/compare/2.0.3...2.0.4)\r\n",
       "images": [
         "https://user-images.githubusercontent.com/25513724/221387376-4dc419c2-0d0a-460c-a920-2d211e78b456.gif",
